@@ -75,8 +75,7 @@ VALUES
 (1,'Laptop-JD', GETUTCDATE()),
 (2,'Desktop-AS', GETUTCDATE());
 
--- Create test attempts. Only one IP was able to login successfully
--- Other attempts are suppose to indicate a bots attempts
+-- Create test attempts records. Shows that a brute force attack was able to access the system after many failures
 
 INSERT INTO [LoginAttempts] ([UserId], [IPAddress], [Success])
 VALUES
