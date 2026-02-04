@@ -11,6 +11,9 @@ GO
 CREATE DATABASE [BruteForceDemo]
 GO 
 
+USE [BruteForceDemo]
+GO 
+
 -- Remove the exising tables if they exist for a clean run
 IF OBJECT_ID('SecurityIncidents') IS NOT NULL DROP TABLE [SecurityIncidents];
 IF OBJECT_ID('LoginAttempts') IS NOT NULL DROP TABLE [LoginAttempts];
